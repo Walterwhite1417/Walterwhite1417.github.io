@@ -1,0 +1,347 @@
+<!-- =========================================================================
+     SECTION: SMILE LAB
+     Layout:
+       1. Header & Lab Mission
+       2. Dedicated Lab / Group Image Space (images/smile-lab.jpg)
+       3. Core Research Pillars (3-column architectural grid)
+       4. Principal Investigator Feature Card
+       5. Research Team Grid (Google Scholar & photo config)
+       6. Previous Supervised Students (Google Scholar & photo config)
+       7. Key Collaborators (Google Scholar & photo config)
+       8. Join SMILE Lab Callout
+
+     HOW TO ADD IMAGES & GOOGLE SCHOLAR PROFILES:
+       - Lab Group Photo: Save your image as images/smile-lab.jpg
+       - Any Member / Student / Collaborator Card:
+         * data-scholar="https://scholar.google.com/citations?user=..."
+           -> Shows "Google Scholar" link and loads their Scholar photo.
+           -> Leave data-scholar="" empty if none.
+         * data-photo="images/filename.jpg"
+           -> Optional local image path that overrides the Scholar photo.
+           -> Leave data-photo="" empty to use Scholar photo or initials.
+     ========================================================================= -->
+
+<section aria-labelledby="smile-heading">
+  <!-- 1. Header & Lab Mission -->
+  <header class="smile-header">
+    <div class="smile-kicker">Statistics Discipline &middot; Khulna University</div>
+    <h1 id="smile-heading" class="section-title">SMILE Lab</h1>
+    <p class="section-subtitle">
+      Statistical Machine Learning &amp; Epidemiological Informatics Lab
+    </p>
+  </header>
+
+  <p class="smile-lead">
+    The SMILE Lab at Khulna University develops rigorous, interpretable statistical and machine learning frameworks for healthcare, epidemiology, and biomedical sciences. Our research bridges classical statistical inference with modern explainable artificial intelligence (SHAP, counterfactual recourse) to ensure predictive models remain clinically transparent and free of data leakage. Working across national health surveys, neurological signal datasets, and multi-omics cohorts, we train undergraduate and graduate researchers to turn complex data into reproducible public health insights.
+  </p>
+
+  <!-- 2. Dedicated Blank Space for Lab / Group Image -->
+  <figure class="lab-figure">
+    <div class="lab-photo-frame">
+      <img
+        src="images/smile-lab.jpg"
+        alt="SMILE Lab team and research environment at Statistics Discipline, Khulna University"
+        data-fallback="true"
+      />
+      <div class="lab-photo-placeholder" aria-hidden="true">
+        <svg
+          class="lab-photo-icon"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="18" height="14" x="3" y="5" rx="2"></rect>
+          <circle cx="9" cy="10" r="1.5"></circle>
+          <path d="m21 15-4.5-4.5L7 19"></path>
+        </svg>
+        <span class="lab-photo-title">Lab &amp; Group Photograph</span>
+        <span class="lab-photo-hint">
+          Upload <code>images/smile-lab.jpg</code> to display your lab photo here
+        </span>
+      </div>
+    </div>
+    <figcaption class="lab-figcaption">
+      SMILE Lab &middot; Statistics Discipline, Khulna University, Khulna-9208, Bangladesh
+    </figcaption>
+  </figure>
+
+  <!-- 3. Core Research Pillars -->
+  <h2 class="subsection-heading">Core Research Pillars</h2>
+  <div class="smile-pillars">
+    <div class="pillar-card">
+      <div>
+        <div class="pillar-index">01</div>
+        <h3 class="pillar-title">Statistical Machine Learning &amp; XAI</h3>
+        <p class="pillar-desc">
+          Leakage-controlled predictive modeling, stacked ensembles, TreeSHAP feature attribution, and counterfactual recourse for clinical decision support.
+        </p>
+      </div>
+      <div class="pillar-methods">
+        TreeSHAP &middot; Stacked Ensembles &middot; Counterfactuals
+      </div>
+    </div>
+
+    <div class="pillar-card">
+      <div>
+        <div class="pillar-index">02</div>
+        <h3 class="pillar-title">Biostatistics &amp; Public Health Informatics</h3>
+        <p class="pillar-desc">
+          Multilevel epidemiological modeling and machine learning on national demographic surveys (BDHS) for maternal health, hypertension, and mental health.
+        </p>
+      </div>
+      <div class="pillar-methods">
+        BDHS Surveillance &middot; Multilevel GLM &middot; Mental Health
+      </div>
+    </div>
+
+    <div class="pillar-card">
+      <div>
+        <div class="pillar-index">03</div>
+        <h3 class="pillar-title">Bioinformatics &amp; Biomedical Signals</h3>
+        <p class="pillar-desc">
+          Integrative gene-network biomarker discovery (WGCNA) and diagnostic classification of fNIRS, EEG, and in-air motion-capture signals.
+        </p>
+      </div>
+      <div class="pillar-methods">
+        WGCNA &middot; fNIRS / EEG &middot; In-Air Motion Dynamics
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Principal Investigator Feature Card -->
+  <h2 class="subsection-heading">Principal Investigator</h2>
+  <div class="pi-card">
+    <div class="photo-frame pi-avatar">
+      <img
+        src="images/maniruzzaman.jpg"
+        alt="Dr. Md. Maniruzzaman"
+        data-fallback="true"
+      />
+      <div class="photo-fallback" aria-hidden="true">
+        <span class="photo-fallback-initials">MM</span>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="pi-name">Dr. Md. Maniruzzaman</h3>
+      <p class="pi-affiliation">
+        Associate Professor, Statistics Discipline &middot; Khulna University, Khulna-9208, Bangladesh
+      </p>
+      <p class="pi-bio">
+        Principal Investigator of the SMILE Lab. His research spans statistical learning, explainable AI, biostatistics, bioinformatics, and epidemiological informatics, with 3,470+ citations and an h-index of 29.
+      </p>
+      <div class="pi-links">
+        <a href="mailto:maniruzzaman@stat.ku.ac.bd">Email</a>
+        <span class="sep" aria-hidden="true">&middot;</span>
+        <a href="https://scholar.google.com/citations?user=kzFY5H4AAAAJ" target="_blank" rel="noopener">
+          Google Scholar
+        </a>
+        <span class="sep" aria-hidden="true">&middot;</span>
+        <a href="https://orcid.org/" target="_blank" rel="noopener">ORCID</a>
+        <span class="sep" aria-hidden="true">&middot;</span>
+        <a href="#publications" data-route="publications">Selected Publications</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Research Team Grid -->
+  <h2 class="subsection-heading">Research Team</h2>
+  <div class="team-grid">
+    <article
+      class="member-card"
+      data-scholar="https://scholar.google.com/citations?user=6HN-Q-IAAAAJ&hl=en"
+      data-photo=""
+    >
+      <div class="member-avatar">
+        <img alt="Md. Goffar Hossain" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">GH</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">Md. Goffar Hossain</h3>
+        <div class="member-role">M.Sc. Researcher</div>
+        <p class="member-focus">
+          Interpretable Machine Learning, Teacher Mental Health Analytics, and Public Health Modeling.
+        </p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+
+    <article class="member-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Md. Asadujjaman" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">MA</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">Md. Asadujjaman</h3>
+        <div class="member-role">M.Sc. / B.Sc. Thesis Researcher</div>
+        <p class="member-focus">
+          Statistical Machine Learning, Demographic Health Modeling, and Applied Biostatistics.
+        </p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+
+    <article class="member-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Md. Shourav Hossain" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">SH</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">Md. Shourav Hossain</h3>
+        <div class="member-role">M.Sc. / B.Sc. Thesis Researcher</div>
+        <p class="member-focus">
+          Epidemiological Informatics, Predictive Health Risk Modeling, and Survey Analytics.
+        </p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+
+    <article class="member-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Md. Sakhawat Arfin" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">SA</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">Md. Sakhawat Arfin</h3>
+        <div class="member-role">M.Sc. / B.Sc. Thesis Researcher</div>
+        <p class="member-focus">
+          Biomedical Signal Classification, Feature Selection, and Clinical Machine Learning.
+        </p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+
+    <article class="member-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="M. H. H. Nahin" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">MN</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">M. H. H. Nahin</h3>
+        <div class="member-role">M.Sc. / B.Sc. Thesis Researcher</div>
+        <p class="member-focus">
+          Integrative Bioinformatics, Biomarker Discovery, and Statistical Learning Pipelines.
+        </p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+
+    <!-- New Team Member Template: Copy, uncomment, and set data-scholar / data-photo
+    <article class="member-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Member Full Name" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">AB</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">Member Full Name</h3>
+        <div class="member-role">B.Sc. / M.Sc. Thesis Researcher</div>
+        <p class="member-focus">Primary research topics and methods.</p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+    -->
+  </div>
+
+  <!-- 6. Previous Supervised Students -->
+  <h2 class="subsection-heading">Previous Supervised Students</h2>
+  <div class="team-grid">
+    <!-- Copy and uncomment one <article class="member-card"> block below for each alumnus/alumna.
+         Set data-scholar="..." to show their Google Scholar link + photo, or leave "" empty.
+         Set data-photo="images/filename.jpg" if uploading a local portrait photo.
+
+    <article
+      class="member-card"
+      data-scholar="https://scholar.google.com/citations?user=SCHOLAR_ID"
+      data-photo=""
+    >
+      <div class="member-avatar">
+        <img alt="Student Full Name" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">SN</span>
+      </div>
+      <div class="member-body">
+        <h3 class="member-name">Student Full Name</h3>
+        <div class="member-role">M.Sc. / B.Sc. Thesis (Year) &middot; Current Position</div>
+        <p class="member-focus">Thesis topic: Title or area of statistical/ML research.</p>
+        <div class="member-links" hidden></div>
+      </div>
+    </article>
+    -->
+  </div>
+  <p class="section-helper-note">
+    Alumni directory for previously supervised B.Sc. (Honours) and M.Sc. thesis students at Khulna University. Uncomment a card block in <code>sections/smile.html</code> and add optional <code>data-scholar</code> or <code>data-photo</code> attributes to list alumni here.
+  </p>
+
+  <!-- 7. Key Collaborators -->
+  <h2 class="subsection-heading">Key Collaborators</h2>
+  <ul class="collab-grid">
+    <li
+      class="collab-card"
+      data-scholar="https://scholar.google.com/citations?user=x8__gM4AAAAJ&hl=ja"
+      data-photo=""
+    >
+      <div class="member-avatar">
+        <img alt="Prof. Jungpil Shin" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">JS</span>
+      </div>
+      <div class="member-body">
+        <div class="collab-name">Prof. Jungpil Shin</div>
+        <p class="collab-org">University of Aizu, Japan</p>
+        <div class="member-links" hidden></div>
+      </div>
+    </li>
+
+    <li class="collab-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Dr. Md. Menhazul Abedin" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">MA</span>
+      </div>
+      <div class="member-body">
+        <div class="collab-name">Dr. Md. Menhazul Abedin</div>
+        <p class="collab-org">Statistics Discipline, Khulna University</p>
+        <div class="member-links" hidden></div>
+      </div>
+    </li>
+
+    <li class="collab-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Prof. Dr. Md. Jahanur Rahman" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">JR</span>
+      </div>
+      <div class="member-body">
+        <div class="collab-name">Prof. Dr. Md. Jahanur Rahman</div>
+        <p class="collab-org">Department of Statistics, University of Rajshahi</p>
+        <div class="member-links" hidden></div>
+      </div>
+    </li>
+
+    <li class="collab-card" data-scholar="" data-photo="">
+      <div class="member-avatar">
+        <img alt="Dr. Jasjit S. Suri" referrerpolicy="no-referrer" data-fallback="true" />
+        <span class="avatar-initials" aria-hidden="true">JS</span>
+      </div>
+      <div class="member-body">
+        <div class="collab-name">Dr. Jasjit S. Suri</div>
+        <p class="collab-org">Global Biomedical Technologies, USA / Idaho State University</p>
+        <div class="member-links" hidden></div>
+      </div>
+    </li>
+  </ul>
+
+  <!-- 8. Join SMILE Lab Callout -->
+  <div class="join-callout">
+    <div class="join-callout-copy">
+      <h2 class="join-callout-title">Join SMILE Lab</h2>
+      <p>
+        Prospective Khulna University B.Sc. (Honours) and M.Sc. students interested in thesis supervision in statistical machine learning, explainable AI, biostatistics, or public health informatics are welcome to write with their academic background and R/Python experience.
+      </p>
+    </div>
+    <a class="join-callout-action" href="mailto:maniruzzaman@stat.ku.ac.bd">
+      Contact PI
+    </a>
+  </div>
+</section>
